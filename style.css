@@ -1,0 +1,106 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0b0f19; /* Very dark blue */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.app-container {
+    background-color: #151e2e;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(0, 255, 170, 0.2);
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid #23314a;
+    text-align: center;
+}
+
+.glow-text {
+    color: #00ffaa; /* Rialo Neon Green/Teal */
+    text-shadow: 0 0 10px rgba(0, 255, 170, 0.5);
+    margin-bottom: 5px;
+}
+
+#subtitle {
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+.score-board {
+    font-size: 18px;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-bottom: 20px;
+    background: #0f172a;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.btn-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.answer-btn {
+    background-color: #1e293b;
+    color: white;
+    border: 2px solid #334155;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.answer-btn:hover {
+    background-color: #334155;
+    border-color: #00ffaa;
+}
+
+/* Colors for correct and wrong answers */
+.correct {
+    background-color: #059669 !important;
+    border-color: #10b981 !important;
+}
+
+.wrong {
+    background-color: #e11d48 !important;
+    border-color: #f43f5e !important;
+}
+
+#explanation-box {
+    background-color: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    border-left: 4px solid #38bdf8;
+}
+
+#next-btn, #restart-btn {
+    background-color: #00ffaa;
+    color: #0b0f19;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+}
+
+#next-btn:hover, #restart-btn:hover {
+    background-color: #00cc88;
+}
+
+.hidden {
+    display: none !important;
+}
